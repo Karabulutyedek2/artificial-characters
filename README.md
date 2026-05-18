@@ -4,8 +4,7 @@ Bu çalışma, Gazi Üniversitesi Veri Bilimi dersi kapsamında hazırlanan bir 
 
 Ekip Üyeleri
 
-Ahmet Hamdi Karabulut
-Ramazan Karataş
+Ahmet Hamdi Karabulut, Ramazan Karataş
 
 Proje Hakkında
 
