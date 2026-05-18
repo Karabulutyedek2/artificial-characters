@@ -1,21 +1,21 @@
-# Yapay Karakter Tanıma Projesi
+Yapay Karakter Tanıma Projesi
 
-Bu çalışma, **Gazi Üniversitesi** Bilgisayar Mühendisliği dersi kapsamında hazırlanan bir makine öğrenmesi projesidir.
+Bu çalışma, Gazi Üniversitesi Veri Bilimi dersi kapsamında hazırlanan bir makine öğrenmesi projesidir.
 
-## 👥 Ekip Üyeleri
+Ekip Üyeleri
 
-* **Ahmet Hamdi Karabulut**
-* **Ramazan Karataş**
+Ahmet Hamdi Karabulut
+Ramazan Karataş
 
-## 📝 Proje Hakkında
+Proje Hakkında
 
 Bu projede, geometrik özelliklerine göre tanımlanmış 10 farklı harfin (A, C, D, E, F, G, H, L, P, R) sınıflandırılması üzerine çalışılmıştır. Farklı algoritmalar kullanılarak veri analizi ve modelleme işlemleri gerçekleştirilmiştir.
 
-## 📁 Dosya Yapısı
+Dosya Yapısı
 
-* **`artificial_characters_classification_v2.ipynb`**: Veri ön işleme ve tüm modelleme kodlarını içeren çalışma dosyası.
-* **`veri_bilimi_makale.docx.pdf`**: Projenin detaylı teknik raporu.
+`artificial_characters_classification_v2.ipynb`: Veri ön işleme ve tüm modelleme kodlarını içeren çalışma dosyası.
+`veri_bilimi_makale.docx.pdf`: Projenin detaylı teknik raporu.
 
-## 💻 Kurulum
+Kurulum
 
 Kodları çalıştırmak için bilgisayarınızda Python ile birlikte `pandas`, `scikit-learn` ve `matplotlib` kütüphanelerinin yüklü olması gerekmektedir.
