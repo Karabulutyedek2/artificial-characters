@@ -1,7 +1,3 @@
-Anladım, en sade ve profesyonel duracak hali bu. Sadece projenin ne olduğunu ve dosyaların ne işe yaradığını anlatıyor:
-
----
-
 # Yapay Karakter Tanıma Projesi
 
 Bu çalışma, **Gazi Üniversitesi** Bilgisayar Mühendisliği dersi kapsamında hazırlanan bir makine öğrenmesi projesidir.
