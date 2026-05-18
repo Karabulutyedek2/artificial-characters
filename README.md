@@ -18,7 +18,7 @@ Bu projede, geometrik özelliklerine göre tanımlanmış 10 farklı harfin (A, 
 ## 📁 Dosya Yapısı
 
 * **`artificial_characters_classification_v2.ipynb`**: Veri ön işleme ve tüm modelleme kodlarını içeren çalışma dosyası.
-* **`veri_bilimi_makale.pdf`**: Projenin detaylı teknik raporu.
+* **`veri_bilimi_makale.docx.pdf`**: Projenin detaylı teknik raporu.
 
 ## 💻 Kurulum
 
